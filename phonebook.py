@@ -18,6 +18,6 @@ running = True
 while running:
     command = input('function(add/delete/end/search/show) \n'
     if command == 'end':
-        running = False
+        break
     commands[command]()
     # commands['add']
